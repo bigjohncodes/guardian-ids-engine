@@ -1,0 +1,42 @@
+name: GuardianIds CI/CD
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        pip install pytest
+
+    - name: Run Tests
+      run: |
+        # In Sprint 1, we start with a simple placeholder test
+        pytest tests/
+
+  deploy:
+    needs: build-and-test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+    - name: Deploy to DigitalOcean
+      run: |
+        echo "Starting deployment to DigitalOcean Droplet..."
+        # This would typically use appleboy/ssh-action to:
+        # 1. SSH into the Droplet
+        # 2. Pull the latest code
+        # 3. run: docker-compose up --build -d

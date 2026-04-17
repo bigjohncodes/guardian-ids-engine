@@ -1,0 +1,34 @@
+# Python & AI Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & Virtual Env
+.env
+.venv
+venv/
+env/
+
+# Node.js & Frontend (Excluded from Backend Engine)
+node_modules/
+dashboard/
+sdk/
+
+# VCS & Config
+.git/
+.github/
+.vscode/
+
+# Build Context Bloat
+tests/
+docs/
+artifacts/
+temp/
+*.log
+*.sqlite
+.DS_Store
+
+# Docker specific
+Dockerfile
+docker-compose.yml
+README.md

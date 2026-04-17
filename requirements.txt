@@ -1,0 +1,30 @@
+# Core API
+fastapi==0.111.0
+uvicorn==0.30.1
+python-multipart==0.0.9
+aiofiles==24.1.0
+requests==2.32.3
+
+# Database & Cache
+sqlalchemy==2.0.31
+asyncpg==0.29.0
+redis==5.0.7
+hiredis==3.0.0
+
+# AI & Image Processing
+onnxruntime==1.18.1
+numpy==1.26.4
+pillow==10.4.0
+opencv-contrib-python-headless==4.10.0.84
+easyocr==1.7.1
+mediapipe==0.10.14
+insightface==0.7.3
+
+# Cloud Storage
+boto3==1.34.135
+
+# Security & Utils
+python-dotenv==1.0.1
+pydantic-settings==2.3.4
+pytz==2024.1
+python-jose[cryptography]==3.3.0
