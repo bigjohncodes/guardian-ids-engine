@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.gitignore
+AGENTS.md
+CLAUDE.md
+Dockerfile
+README.md
+eslint.config.mjs
+next-env.d.ts
+tsbuildinfo
